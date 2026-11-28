@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speculative-tool-call-drafter"
+version = "0.1.0"
+description = "N-gram + schema-skeleton drafter predicting deterministic JSON tool-call keys and repeated CLI flags for speculative verification"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+speculative-tool-call-drafter = "speculative_tool_call_drafter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["speculative_tool_call_drafter*"]
